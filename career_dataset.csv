@@ -1,0 +1,181 @@
+python,java,c_cpp,html_css,javascript,sql,data_analysis,machine_learning,deep_learning,communication,problem_solving,design,networking,cybersecurity,cloud,career
+1,0,0,1,0,1,1,1,0,1,1,0,0,0,0,Data Scientist
+1,0,0,0,0,1,1,0,0,1,1,0,0,0,0,Data Scientist
+0,0,0,1,0,1,1,1,1,1,1,0,0,0,0,Data Scientist
+1,0,0,0,0,1,1,1,0,1,1,0,0,0,0,Data Scientist
+1,1,0,0,0,1,1,1,0,1,1,0,0,0,1,Data Scientist
+1,0,0,0,0,1,0,1,0,1,1,0,0,0,0,Data Scientist
+1,0,1,0,0,1,1,1,0,0,1,0,1,1,0,Data Scientist
+1,0,0,0,0,1,1,1,0,1,1,0,0,0,0,Data Scientist
+1,0,0,0,0,1,1,0,0,1,1,0,0,0,0,Data Scientist
+1,0,0,0,0,1,1,1,0,1,1,0,0,0,0,Data Scientist
+0,0,0,0,0,1,1,1,1,1,1,0,0,0,0,Data Scientist
+0,0,0,0,0,1,1,0,0,1,1,1,0,0,0,Data Scientist
+1,1,0,0,0,1,1,1,0,1,1,1,0,0,0,Data Scientist
+1,0,0,0,0,1,1,1,0,1,1,0,0,0,0,Data Scientist
+1,0,0,0,0,1,1,1,0,1,1,0,0,0,0,Data Scientist
+1,0,0,0,0,1,1,1,0,1,1,0,0,1,0,Data Scientist
+1,1,0,0,0,1,1,1,0,1,1,0,0,0,0,Data Scientist
+1,0,0,0,0,1,0,1,0,1,1,0,0,0,1,Data Scientist
+1,1,0,0,0,1,0,1,1,0,0,0,0,0,1,Machine Learning Engineer
+1,0,0,0,0,1,0,1,1,0,1,0,0,0,1,Machine Learning Engineer
+1,0,0,0,0,1,0,1,1,0,1,0,0,0,1,Machine Learning Engineer
+1,0,0,0,1,1,0,1,1,0,1,1,0,0,0,Machine Learning Engineer
+1,1,0,0,0,1,0,1,1,0,1,0,0,0,1,Machine Learning Engineer
+1,0,0,1,0,1,0,0,1,0,1,0,0,0,1,Machine Learning Engineer
+1,0,0,1,0,0,0,0,1,0,1,0,1,0,1,Machine Learning Engineer
+1,1,0,0,0,1,0,1,1,0,0,0,0,1,0,Machine Learning Engineer
+1,0,1,0,1,1,0,1,1,0,1,0,0,0,1,Machine Learning Engineer
+1,0,0,0,0,1,0,0,1,0,0,0,0,0,1,Machine Learning Engineer
+1,0,0,0,0,1,0,1,1,0,1,0,0,1,0,Machine Learning Engineer
+0,0,0,1,0,1,0,1,1,0,1,0,0,0,0,Machine Learning Engineer
+1,0,0,0,1,1,0,1,1,0,1,0,0,1,1,Machine Learning Engineer
+0,0,0,0,0,1,0,1,1,0,1,0,0,0,1,Machine Learning Engineer
+1,0,0,0,0,1,1,0,0,0,1,0,0,0,1,Machine Learning Engineer
+1,0,0,0,0,0,0,0,0,1,1,0,1,0,1,Machine Learning Engineer
+1,1,1,0,0,1,0,1,1,0,1,1,0,0,1,Machine Learning Engineer
+1,0,0,0,0,1,0,1,1,0,1,0,0,0,1,Machine Learning Engineer
+1,0,0,1,1,1,0,1,0,0,1,1,0,0,0,Web Developer
+1,0,0,1,1,1,0,0,0,0,1,1,0,0,0,Web Developer
+1,0,0,1,1,1,0,0,0,0,0,1,0,0,0,Web Developer
+1,0,0,1,1,1,1,0,1,0,0,1,0,0,0,Web Developer
+1,0,0,1,1,1,0,0,0,0,1,1,0,0,0,Web Developer
+1,1,0,1,1,1,0,0,0,0,1,1,0,0,0,Web Developer
+0,0,0,1,1,1,0,0,1,0,1,1,0,0,0,Web Developer
+1,0,0,1,1,1,0,1,0,0,1,1,0,0,0,Web Developer
+1,0,1,1,0,1,0,0,0,0,1,1,0,0,0,Web Developer
+0,1,1,1,1,1,0,0,0,0,1,1,0,0,0,Web Developer
+1,0,0,1,0,1,0,0,0,0,1,1,1,0,0,Web Developer
+1,0,0,1,1,1,0,0,0,0,1,1,0,0,0,Web Developer
+1,0,0,1,1,1,0,0,0,0,1,1,1,0,0,Web Developer
+1,0,0,1,1,1,0,0,0,0,1,1,0,0,0,Web Developer
+1,0,0,1,1,1,0,0,0,0,1,1,0,0,0,Web Developer
+0,0,0,1,1,1,0,0,0,0,1,1,0,0,1,Web Developer
+1,0,1,1,1,1,0,0,0,0,1,1,0,0,0,Web Developer
+1,0,0,0,0,1,1,1,0,0,0,1,0,0,0,Web Developer
+1,1,1,0,0,1,0,0,0,1,1,0,0,0,0,Software Developer
+1,1,1,0,0,1,0,0,0,1,1,1,0,0,1,Software Developer
+1,1,1,1,0,1,0,0,0,1,1,0,0,0,0,Software Developer
+1,1,1,0,0,1,0,0,0,1,1,0,0,0,0,Software Developer
+0,1,1,0,0,1,0,0,1,1,1,0,0,0,0,Software Developer
+1,1,1,0,0,0,0,0,0,1,1,0,0,0,0,Software Developer
+1,0,1,0,0,1,0,0,0,1,1,0,0,0,0,Software Developer
+1,1,1,0,0,1,0,0,0,1,1,0,0,0,0,Software Developer
+1,0,1,0,0,1,0,0,0,1,1,0,0,0,0,Software Developer
+1,1,1,0,0,1,0,0,0,1,1,0,0,0,0,Software Developer
+1,1,1,0,0,1,1,0,0,1,1,0,0,0,0,Software Developer
+1,1,1,0,0,1,0,0,0,0,1,0,0,0,0,Software Developer
+1,1,0,1,0,0,0,0,0,1,1,0,0,0,1,Software Developer
+1,1,1,0,0,1,0,0,0,1,1,0,0,0,0,Software Developer
+1,1,1,1,0,1,0,0,1,1,1,0,0,0,0,Software Developer
+1,1,1,0,0,1,0,0,0,1,1,0,0,0,0,Software Developer
+1,1,1,0,1,1,1,0,0,1,1,0,0,0,0,Software Developer
+1,1,1,0,0,1,0,0,1,1,1,0,0,0,0,Software Developer
+1,0,0,0,0,0,0,0,0,1,1,1,1,1,0,Cybersecurity Analyst
+0,0,0,0,0,0,0,0,0,1,1,0,1,1,1,Cybersecurity Analyst
+1,1,1,0,0,1,0,0,0,1,0,0,1,0,0,Cybersecurity Analyst
+1,0,0,0,0,0,0,1,0,0,1,0,1,0,0,Cybersecurity Analyst
+1,0,0,0,0,0,0,1,0,1,1,0,1,1,0,Cybersecurity Analyst
+1,0,0,0,0,1,0,0,0,1,1,1,1,1,0,Cybersecurity Analyst
+1,1,0,0,0,0,0,0,0,1,0,0,1,1,0,Cybersecurity Analyst
+1,0,0,0,0,0,0,0,0,1,1,0,1,1,0,Cybersecurity Analyst
+1,0,0,0,0,0,0,0,0,1,1,0,1,1,0,Cybersecurity Analyst
+1,0,0,0,0,0,1,0,0,1,1,0,1,1,0,Cybersecurity Analyst
+1,0,0,0,0,1,0,0,0,1,1,0,1,1,0,Cybersecurity Analyst
+1,0,0,0,0,0,0,0,0,1,1,0,1,1,0,Cybersecurity Analyst
+1,0,0,1,0,0,0,0,0,1,1,0,0,1,0,Cybersecurity Analyst
+1,0,1,0,0,0,0,0,0,1,1,0,1,1,0,Cybersecurity Analyst
+1,0,0,0,0,0,0,0,0,1,1,0,1,1,0,Cybersecurity Analyst
+0,0,0,0,0,0,0,0,0,1,1,0,1,1,0,Cybersecurity Analyst
+1,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Cybersecurity Analyst
+1,0,0,0,1,0,0,0,0,1,0,0,1,1,0,Cybersecurity Analyst
+1,1,1,0,1,0,0,0,0,1,1,0,0,0,1,Cloud Engineer
+1,0,0,0,0,0,0,1,0,0,1,0,1,0,1,Cloud Engineer
+1,1,0,0,0,0,1,0,0,1,1,0,1,0,1,Cloud Engineer
+1,1,0,1,0,0,0,0,0,1,1,1,1,1,1,Cloud Engineer
+1,1,0,0,0,0,0,0,0,1,1,0,0,0,1,Cloud Engineer
+1,1,0,0,0,0,1,0,0,0,1,0,1,0,1,Cloud Engineer
+1,0,0,0,1,1,0,0,0,1,1,0,1,1,1,Cloud Engineer
+1,1,0,0,0,0,0,1,0,1,1,0,1,0,1,Cloud Engineer
+1,1,0,1,0,0,0,0,0,1,0,0,1,0,1,Cloud Engineer
+1,1,0,0,0,0,0,1,0,1,1,1,1,0,1,Cloud Engineer
+1,1,0,0,0,0,0,0,0,1,1,1,1,0,1,Cloud Engineer
+1,1,0,0,0,0,0,0,0,1,0,0,1,0,1,Cloud Engineer
+1,1,1,0,0,0,0,0,0,1,1,0,1,0,1,Cloud Engineer
+1,1,0,1,0,0,0,0,0,1,1,0,1,0,1,Cloud Engineer
+1,1,0,0,1,0,0,0,0,1,1,0,1,1,1,Cloud Engineer
+1,1,0,1,0,0,0,0,0,0,0,0,0,0,1,Cloud Engineer
+1,1,0,1,0,0,0,0,0,1,0,1,1,0,1,Cloud Engineer
+1,1,0,1,1,0,0,0,0,1,1,0,1,0,1,Cloud Engineer
+0,0,0,1,1,0,0,0,1,0,1,1,0,0,0,UI/UX Designer
+1,0,0,1,1,0,0,0,0,1,1,0,0,0,0,UI/UX Designer
+0,0,0,1,1,0,0,0,0,1,1,1,0,0,1,UI/UX Designer
+0,0,0,1,1,0,0,0,0,1,1,1,1,0,0,UI/UX Designer
+0,1,0,1,1,0,0,1,1,1,1,1,1,0,0,UI/UX Designer
+0,0,1,1,1,0,0,0,1,1,0,1,1,0,0,UI/UX Designer
+0,0,0,1,1,0,0,0,0,0,1,1,0,0,0,UI/UX Designer
+0,0,0,1,1,0,0,0,0,1,1,1,0,0,0,UI/UX Designer
+0,0,0,1,1,0,0,0,0,1,1,1,0,0,0,UI/UX Designer
+0,0,0,1,1,0,1,0,0,1,1,1,0,0,0,UI/UX Designer
+0,0,0,1,1,0,0,0,0,1,1,1,0,0,0,UI/UX Designer
+0,0,0,1,1,0,0,0,0,1,1,1,0,0,0,UI/UX Designer
+0,0,0,1,1,0,0,0,0,1,1,1,0,0,0,UI/UX Designer
+0,0,0,1,1,0,0,1,1,1,1,1,0,0,0,UI/UX Designer
+0,0,0,1,0,0,1,0,0,1,1,1,0,0,0,UI/UX Designer
+0,0,0,1,1,0,0,0,0,1,1,1,0,0,0,UI/UX Designer
+0,0,0,1,1,0,0,0,1,1,1,1,0,0,0,UI/UX Designer
+0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,UI/UX Designer
+1,0,0,0,0,1,0,0,0,1,0,1,0,0,0,Database Administrator
+1,0,0,0,0,1,0,0,0,1,1,0,0,0,0,Database Administrator
+1,0,0,0,0,1,0,0,0,1,1,0,1,0,0,Database Administrator
+1,0,0,0,0,0,1,1,0,1,0,1,1,0,0,Database Administrator
+1,0,0,0,1,1,0,1,0,1,1,0,1,0,0,Database Administrator
+1,0,0,0,0,1,0,0,0,1,1,0,1,0,0,Database Administrator
+1,0,0,0,0,1,0,0,0,1,1,0,1,0,0,Database Administrator
+1,0,0,0,0,1,1,0,0,1,1,0,1,0,0,Database Administrator
+1,0,0,0,0,1,0,0,0,1,1,0,1,0,0,Database Administrator
+1,0,0,0,0,1,0,0,0,1,1,0,1,0,0,Database Administrator
+1,0,0,0,0,1,0,0,0,1,0,1,1,0,0,Database Administrator
+1,0,1,0,0,0,0,0,0,1,1,1,0,0,0,Database Administrator
+1,0,0,0,0,1,0,0,0,1,1,0,0,0,0,Database Administrator
+1,0,0,0,0,1,0,0,0,1,1,0,1,0,0,Database Administrator
+1,0,0,0,0,1,1,0,0,1,1,0,0,0,0,Database Administrator
+0,0,0,0,0,1,0,0,0,1,1,0,1,0,0,Database Administrator
+1,0,0,0,0,1,0,0,0,1,1,0,1,0,0,Database Administrator
+1,0,0,0,0,1,0,0,0,1,1,0,1,0,0,Database Administrator
+1,0,1,0,0,0,1,1,1,0,1,0,0,0,0,AI Research Assistant
+1,0,0,0,0,0,1,1,1,0,1,0,0,0,0,AI Research Assistant
+1,1,0,0,0,0,0,1,1,0,1,0,0,0,0,AI Research Assistant
+1,0,0,0,0,0,1,1,1,0,1,0,1,0,0,AI Research Assistant
+0,0,0,0,0,0,1,1,1,0,1,0,0,0,0,AI Research Assistant
+1,0,0,0,0,0,1,1,1,1,1,0,0,1,0,AI Research Assistant
+1,0,0,0,0,0,1,1,1,0,1,0,0,0,1,AI Research Assistant
+1,1,0,0,0,0,1,1,1,0,1,0,0,1,0,AI Research Assistant
+1,0,0,1,0,0,1,1,1,0,1,0,0,0,1,AI Research Assistant
+0,0,0,0,0,0,1,1,1,0,1,0,0,0,0,AI Research Assistant
+1,0,0,0,0,1,1,1,0,0,1,0,0,0,0,AI Research Assistant
+1,0,0,0,0,0,1,1,1,0,1,0,0,0,0,AI Research Assistant
+1,0,0,0,0,0,1,1,1,0,1,0,0,0,0,AI Research Assistant
+1,0,0,0,0,0,1,1,1,0,1,0,0,0,0,AI Research Assistant
+1,0,0,1,0,0,1,0,1,0,0,0,0,0,0,AI Research Assistant
+1,0,0,0,0,0,0,1,1,0,1,0,1,1,0,AI Research Assistant
+1,0,0,0,0,0,1,1,1,0,1,1,0,0,0,AI Research Assistant
+1,0,0,0,0,0,1,1,1,0,1,0,1,0,0,AI Research Assistant
+1,0,0,1,1,1,0,0,0,1,1,1,0,0,0,Frontend Developer
+0,1,0,1,1,0,0,0,1,1,0,1,0,0,0,Frontend Developer
+0,0,1,1,1,0,0,0,0,1,0,1,0,0,0,Frontend Developer
+0,0,0,1,0,0,0,0,0,1,1,1,1,0,0,Frontend Developer
+0,0,0,1,1,0,0,0,0,1,1,1,0,0,0,Frontend Developer
+0,0,0,1,1,0,0,0,0,1,1,1,0,1,0,Frontend Developer
+0,0,0,1,1,1,0,0,0,0,1,1,0,1,0,Frontend Developer
+0,0,0,1,0,0,0,0,0,1,1,1,0,0,0,Frontend Developer
+0,0,0,1,1,0,0,0,0,0,1,1,0,0,0,Frontend Developer
+0,0,0,1,1,0,0,0,0,1,1,1,0,0,0,Frontend Developer
+0,0,0,1,0,0,0,0,0,1,1,1,0,0,0,Frontend Developer
+0,0,0,1,1,0,0,0,0,1,1,1,0,1,0,Frontend Developer
+0,0,0,1,1,1,0,1,0,1,1,1,0,0,0,Frontend Developer
+0,0,0,1,1,0,0,0,0,1,0,1,0,0,0,Frontend Developer
+0,0,0,1,1,0,0,0,0,0,1,1,0,0,0,Frontend Developer
+0,0,0,1,1,0,0,0,0,0,1,1,0,0,0,Frontend Developer
+0,0,0,1,1,0,0,0,0,1,1,1,0,1,0,Frontend Developer
+0,0,0,1,1,0,1,0,0,1,1,1,0,0,0,Frontend Developer
